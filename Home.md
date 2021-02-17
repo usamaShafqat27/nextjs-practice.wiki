@@ -1,0 +1,1 @@
+This is my first nextjs app. I've just converted the project to use Typescript instead of Javascript. My initial plan for this application is for it to be a blog app but we'll see where the road takes us.
